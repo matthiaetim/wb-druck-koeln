@@ -1,0 +1,8 @@
+# Arbeitsmaterial, gehört nicht auf die Website
+_material/
+.claude/
+.impeccable/
+.taste-skill/
+shots/
+.DS_Store
+Bildschirmfoto*.png
